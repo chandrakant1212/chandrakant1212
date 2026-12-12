@@ -35,8 +35,6 @@
 
 ## 🌍 Open Source Contributions
 
-![Top Contributed Repos](https://github-contributor-stats.vercel.app/api?username=chandrakant1212&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 [![Holopin Badges](https://holopin.me/chandrakant1212)](https://holopin.io/@chandrakant1212)
 
 ---
