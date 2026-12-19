@@ -23,7 +23,7 @@
 ### Selected Projects
 
 - **[AgenticSQL Studio](https://github.com/chandrakant1212/AgenticSQL-Studio)** · *LangGraph, PydanticAI, Qdrant, FastAPI, Next.js 15, TypeScript, PostgreSQL, Docker*  
-  Auditable full-stack Text-to-SQL platform with live SSE streaming and recursive `sqlglot` AST safety guardrails — **28/28 adversarial SQL payloads blocked**, **99 passing backend tests**, `<0.01 ms` deterministic routing. *([v1 Demo](https://agenticsqlcs.streamlit.app/))*
+  Auditable full-stack Text-to-SQL platform with live SSE streaming and recursive `sqlglot` AST safety guardrails — **28/28 adversarial SQL payloads blocked**, **99 passing backend tests**, `<0.01 ms` deterministic routing. *([Live Demo](https://agentic-sql-studio.vercel.app/))*
 
 - **[ChemCopilot](https://github.com/chandrakant1212/ChemCopilot)** · *RAG, LangChain, FAISS, NVIDIA NIM (LLaMA), Plotly, Streamlit* · **[Live Demo](https://huggingface.co/spaces/Chandrakant2121/ChemCopilot)**  
   Domain-specific AI assistant for chemical process engineering with cited PDF textbook retrieval, LaTeX equations, and built-in ChemE calculators.
