@@ -1,80 +1,49 @@
-<h1 align="center">Hi 👋, I'm Chandrakant Singariya</h1>
-<h3 align="center">B.Tech @ IIT Roorkee · Software · ML Enthusiats </h3>
+# Chandrakant Singariya
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/chandrakant-singariya-8b7a852a9/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:chandrakant@ch.iitr.ac.in">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://x.com/chandraa.kant">
-    <img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/chandraa.kant">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" />
-  </a>
-  <a href="https://portfoliochandrakant.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+**B.Tech @ IIT Roorkee** (Chemical Engineering) · **Software Engineering · Applied AI / ML**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chandrakant1212&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+> I build and ship production-minded AI and full-stack systems—with real guardrails, automated tests, and live demos. Currently **open to Software Engineering, Applied AI, and Data Science / ML roles**, eager to learn fast and contribute from day one.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chandrakant-singariya-8b7a852a9/)
+[![Email](https://img.shields.io/badge/chandrakantsingariya%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:chandrakantsingariya@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfoliochandrakant.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/chandrakant12/)
 
 ---
 
-## 👨‍💻 About Me
+### Highlights
 
-- 🎓 **B.Tech student at IIT Roorkee** — Chemical Engineering with a strong focus on Software & ML
-- 🔍 **Actively seeking Software Engineering and Data Science role opportunities** 
-- 🧠 Interests: **Full-Stack Development**, **Machine Learning**
-- 💼 **Portfolio:** [https://portfoliochandrakant.vercel.app/](https://portfoliochandrakant.vercel.app/)
-- 📫 Reach me at **chandrakant@ch.iitr.ac.in**
-
-## 🌍 Open Source Contributions
-
-[![Holopin Badges](https://holopin.me/chandrakant1212)](https://holopin.io/@chandrakant1212)
+- 🥇 **1st Place** — MachineLearning.ai Hackathon, IIT Guwahati *(Top 10% in certification)*
+- ⚡ **LeetCode Contests** — Global Rank **1,087** (Weekly 468) · **1,128** (Weekly 525) · **1,620** (Biweekly 191) · [C++ Solutions](https://github.com/chandrakant1212/LC-Solutions)
+- 🏆 **Top 20 of 200+ teams** — Enactus Nationals 2024
+- 🛠️ **Hacktoberfest 2025 Super Contributor** — 8 merged PRs ([Holopin](https://holopin.io/@chandrakant1212))
 
 ---
 
-## 💻 Tech Stack
+### Selected Projects
 
-**Languages**
+- **[AgenticSQL Studio](https://github.com/chandrakant1212/AgenticSQL-Studio)** · *LangGraph, PydanticAI, Qdrant, FastAPI, Next.js 15, TypeScript, PostgreSQL, Docker*  
+  Auditable full-stack Text-to-SQL platform with live SSE streaming and recursive `sqlglot` AST safety guardrails — **28/28 adversarial SQL payloads blocked**, **99 passing backend tests**, `<0.01 ms` deterministic routing. *([v1 Demo](https://agenticsqlcs.streamlit.app/))*
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+- **[ChemCopilot](https://github.com/chandrakant1212/ChemCopilot)** · *RAG, LangChain, FAISS, NVIDIA NIM (LLaMA), Plotly, Streamlit* · **[Live Demo](https://huggingface.co/spaces/Chandrakant2121/ChemCopilot)**  
+  Domain-specific AI assistant for chemical process engineering with cited PDF textbook retrieval, LaTeX equations, and built-in ChemE calculators.
 
-**Frontend**
+- **[Kuku PromoFinder AI](https://github.com/chandrakant1212/Kuku-PromoFinder-AI)** · *Google Gemini, Python, pytest, GitHub Actions, Streamlit* · **[Live Demo](https://kuku-promofinder-ai.streamlit.app/)**  
+  Screenplay analysis system that discovers and ranks 20–60s promo clips with deterministic timestamp validation, editorial quality gates, and CI tests.
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+- **[Satellite Imagery Property Valuation](https://github.com/chandrakant1212/Satellite-Imagery-Based-Property-Valuation-A-Multimodal-Deep-Learning-Approach)** · *PyTorch, ResNet-18, MLP, Grad-CAM*  
+  Multimodal deep learning pipeline fusing satellite imagery with tabular housing data — improved **R² from 0.795 → 0.825** with Grad-CAM explainability.
 
-**Backend & Cloud**
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-**ML / Data Science**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+*More:* [AutoJudge](https://github.com/chandrakant1212/Autojudge) (NLP) · [LLM Failure Case Generator](https://github.com/chandrakant1212/LLM-Failure-Case-Generator) · [Mental Health RAG Chatbot](https://github.com/chandrakant1212/mental-health-chatbot) · [CodeCracker VS Code Extension](https://github.com/chandrakant1212/CPH-VS-Code-Extension-LeetCode-)
 
 ---
+
+### Core Stack
+
+**Languages:** Python · C++ · TypeScript · JavaScript · SQL  
+**AI & ML:** LangGraph · LangChain · PydanticAI · PyTorch · scikit-learn · RAG · Qdrant · FAISS · ChromaDB  
+**Full-Stack & Cloud:** FastAPI · Next.js · React · Node.js · PostgreSQL · Docker · GitHub Actions · pytest · Vercel
+
+---
+
+📬 **Hiring for SWE, Applied AI, or ML/DS roles?** I’d love to connect — email me at **[chandrakantsingariya@gmail.com](mailto:chandrakantsingariya@gmail.com)** or message me on [LinkedIn](https://www.linkedin.com/in/chandrakant-singariya-8b7a852a9/).
